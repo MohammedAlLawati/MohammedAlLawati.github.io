@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" stroke="#0f9d63" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" stroke="#167a56" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
 <circle cx="100" cy="100" r="34"/>
 <circle cx="100" cy="100" r="20" stroke-width="2"/>
 <path d="M100 50V30M100 170V150M50 100H30M170 100H150M65 65L51 51M149 149L135 135M135 65L149 51M51 149L65 135"/>
