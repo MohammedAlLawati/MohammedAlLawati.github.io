@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0a1e3f">
+  <meta name="theme-color" content="#0b0f14">
   <title>Mohammed Al Lawati | Renewable Energy Engineer</title>
   <meta name="description" content="Mohammed Al Lawati, renewable energy engineer in Muscat, Oman. Solar PV design, energy storage and green hydrogen.">
   <meta property="og:title" content="Mohammed Al Lawati | Renewable Energy Engineer">
@@ -15,12 +15,13 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
   <header class="nav">
     <div class="container nav-inner">
+      <a class="brand" href="#top">Mohammed Al Lawati</a>
       <nav aria-label="Sections">
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
@@ -34,14 +35,24 @@
 
   <main id="top">
     <section class="hero">
-      <span class="deco deco-right deco-top" style="background-image:url(assets/deco/pylon-light.svg)" aria-hidden="true"></span>
+      <svg class="sunpath" viewBox="0 0 560 420" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1">
+          <path d="M20 380 Q280 -60 540 380" opacity=".55"/>
+          <path d="M60 380 Q280 20 500 380" opacity=".35"/>
+          <path d="M100 380 Q280 100 460 380" opacity=".22"/>
+          <line x1="0" y1="380" x2="560" y2="380" opacity=".25"/>
+          <path d="M280 380 V160" stroke-dasharray="2 6" opacity=".35"/>
+        </g>
+        <circle cx="410" cy="215" r="5" fill="currentColor"/>
+        <circle cx="410" cy="215" r="16" stroke="currentColor" opacity=".3"/>
+      </svg>
       <div class="container hero-inner">
         <img class="headshot" src="assets/headshot.jpg" alt="Portrait of Mohammed Al Lawati" width="240" height="240">
         <div>
           <p class="eyebrow">Muscat, Oman</p>
           <h1>Mohammed Jawad Al&nbsp;Lawati</h1>
           <p class="tagline">Renewable Energy Engineer</p>
-          <p class="focus">Solar PV &middot; Energy Storage &middot; Green Hydrogen</p>
+          <p class="focus">Solar PV<span class="sep">/</span>Energy Storage<span class="sep">/</span>Green Hydrogen</p>
           <div class="actions">
             <a class="btn btn-primary" href="assets/Mohammed_Al_Lawati_CV.pdf" download>Download CV</a>
             <a class="btn" href="https://www.linkedin.com/in/mohammed-al-lawati-8a33b3225" target="_blank" rel="noopener">LinkedIn</a>
@@ -52,9 +63,8 @@
     </section>
 
     <section id="about" class="section">
-      <span class="deco deco-left deco-top" style="background-image:url(assets/deco/sun-green.svg)" aria-hidden="true"></span>
-      <span class="deco deco-right deco-bottom" style="background-image:url(assets/deco/panels.svg)" aria-hidden="true"></span>
       <div class="container narrow">
+        <p class="label"><span>01</span>Profile</p>
         <h2>About</h2>
         <p>I'm a renewable energy engineer with 3+ years designing and delivering grid-tied solar PV systems at an Omani EPC company. I was the design and stakeholder-approval focal point on PDO's Project NOOR, which installed 2+ MW of residential rooftop PV across the Sultanate.</p>
         <p>My work spans PVsyst and HelioScope simulation, techno-economic feasibility and LCOE analysis, commissioning, cost estimation and Python automation. I'm currently completing an MSc in Hydrogen Technology and Economy as a Shell Nawafidh Scholar, and I'm interested in solar PV, battery energy storage (BESS) and power systems engineering roles across the GCC.</p>
@@ -67,9 +77,8 @@
     </section>
 
     <section id="experience" class="section alt">
-      <span class="deco deco-left deco-top" style="background-image:url(assets/deco/house.svg)" aria-hidden="true"></span>
-      <span class="deco deco-right deco-bottom" style="background-image:url(assets/deco/pylon-green.svg)" aria-hidden="true"></span>
       <div class="container narrow">
+        <p class="label"><span>02</span>Career</p>
         <h2>Experience</h2>
         <ol class="timeline">
           <li>
@@ -114,9 +123,8 @@
     </section>
 
     <section id="achievements" class="section">
-      <span class="deco deco-left deco-top" style="background-image:url(assets/deco/panels-green.svg)" aria-hidden="true"></span>
-      <span class="deco deco-right deco-bottom" style="background-image:url(assets/deco/sun.svg)" aria-hidden="true"></span>
       <div class="container">
+        <p class="label"><span>03</span>Selected Work</p>
         <h2>Key Achievements</h2>
         <div class="cards">
           <article class="card">
@@ -165,9 +173,8 @@
     </section>
 
     <section id="skills" class="section alt">
-      <span class="deco deco-left deco-top" style="background-image:url(assets/deco/pylon.svg)" aria-hidden="true"></span>
-      <span class="deco deco-right deco-bottom" style="background-image:url(assets/deco/panels-green.svg)" aria-hidden="true"></span>
       <div class="container narrow">
+        <p class="label"><span>04</span>Toolkit</p>
         <h2>Skills</h2>
         <div class="skill-group">
           <h3>Solar Design &amp; Simulation</h3>
@@ -189,9 +196,8 @@
     </section>
 
     <section id="education" class="section">
-      <span class="deco deco-left deco-bottom" style="background-image:url(assets/deco/sun-green.svg)" aria-hidden="true"></span>
-      <span class="deco deco-right deco-top" style="background-image:url(assets/deco/house.svg)" aria-hidden="true"></span>
       <div class="container narrow">
+        <p class="label"><span>05</span>Learning</p>
         <h2>Education</h2>
         <div class="entry">
           <div class="role-head">
@@ -220,9 +226,8 @@
     </section>
 
     <section id="contact" class="section contact">
-      <span class="deco deco-left deco-bottom" style="background-image:url(assets/deco/panels-light.svg)" aria-hidden="true"></span>
-      <span class="deco deco-right deco-top" style="background-image:url(assets/deco/pylon-light.svg)" aria-hidden="true"></span>
       <div class="container narrow center">
+        <p class="label"><span>06</span>Contact</p>
         <h2>Get in Touch</h2>
         <p>Open to solar PV, energy storage and power systems roles across the GCC.</p>
         <div class="actions center">
