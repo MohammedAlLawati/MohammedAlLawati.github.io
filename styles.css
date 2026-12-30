@@ -139,6 +139,24 @@ h1 { font-size: clamp(34px, 5.2vw, 54px); font-weight: 600; letter-spacing: -0.0
 .btn:hover { background: var(--surface); border-color: #3d4b5a; text-decoration: none; }
 .btn-primary { background: #22493c; border-color: #4a8670; color: #ffffff; font-weight: 600; }
 .btn-primary:hover { background: #2a5747; border-color: var(--accent); }
+.btn-linkedin, .contact .btn.btn-linkedin { background: #0a66c2; border-color: #0a66c2; color: #ffffff; font-weight: 600; }
+.btn-linkedin:hover, .contact .btn.btn-linkedin:hover { background: #004182; border-color: #004182; }
+.in-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #0a66c2;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  padding-top: 1px;
+}
 
 /* Sections */
 .section { padding: 96px 0; border-bottom: 1px solid var(--line); }
@@ -279,7 +297,8 @@ h1 { font-size: clamp(34px, 5.2vw, 54px); font-weight: 600; letter-spacing: -0.0
   html { scroll-padding-top: 100px; }
   .hero { padding: 56px 0 60px; }
   .sunpath { width: 340px; right: -150px; opacity: 0.25; }
-  .btn { padding: 9px 16px; font-size: 14px; }
+  .btn { padding: 9px 13px; font-size: 14px; gap: 6px; }
+  .in-logo { width: 17px; height: 17px; font-size: 11px; }
   .actions { gap: 8px; }
   .hero-inner { flex-direction: column; text-align: center; gap: 28px; }
   .headshot { width: 156px; height: 156px; }
